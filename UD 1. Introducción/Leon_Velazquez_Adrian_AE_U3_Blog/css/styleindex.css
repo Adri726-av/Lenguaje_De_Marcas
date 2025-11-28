@@ -1,0 +1,79 @@
+h1{
+	text-align: center;
+}
+
+/* Imagenes */
+
+img{
+	display: block;
+	margin: auto;
+	border-radius: 25px;
+	border: 2px solid #d4af37;
+	padding: 5px;
+}
+
+img:hover{
+	box-shadow: 0 0 12px 15px rgba(255, 208, 0, 0.5);
+}
+
+div.top{
+	background-image: url(../images/archivos.webp);
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+	width: 100%;
+	height: 300px;
+}
+
+
+body {
+	background-color: #1c1c1c;
+	margin: 0;
+}
+
+/* Barra de navegacion */
+
+ul.enlaces {
+	background-color: black;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 20px;
+	list-style: none;
+	padding: 30px;
+}
+
+ul.enlaces li a {
+	color: #d4af37;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+ul.enlaces li a:hover {
+	color: white;
+	text-shadow: 0 0 20px rgba(255, 0, 0, 10);
+}
+
+/* Contenido */
+
+h2, h3, p, li {
+	color: #e0e0e0;
+}
+
+h1, h2, h3, p {
+	margin: 30px;
+}
+
+ul.lista li{
+	margin-left: 50px;
+	padding: 10px;
+}
+
+a {
+	color: #c0392b;
+}
+
+h1 {
+	color: #d4af37;
+}
+

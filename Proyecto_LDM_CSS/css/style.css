@@ -1,0 +1,41 @@
+
+.img-izq{
+    float: left;
+}
+
+header{
+    overflow: auto;
+}
+
+p{
+
+}
+
+aside{
+    float:left;
+    width: 26%;
+}
+
+article{
+    float:left;
+    width: 70%;
+}
+
+a:visited {
+    color: red;
+}
+
+li{
+    float:left;
+    margin-left: 5%;
+}
+
+ul{
+    clear: both; 
+}
+
+a:hover {
+    color: yellow;
+    text-decoration: none;
+}
+

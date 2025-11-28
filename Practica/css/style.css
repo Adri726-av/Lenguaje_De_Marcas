@@ -1,0 +1,25 @@
+body {
+    background-color: #1c1c1c; /* Color de fondo del body (toda la página) */
+    margin: 0; 
+}
+
+h1{
+    text-align: center; /* centrar el texto */
+    color: aliceblue;
+}
+
+.navbar{
+    display: flex; /* Posicionar los elementos a la derecha */
+    justify-content: center; /* Centrar los elementos horizontalmente */
+    align-items: center; /* Centrar los elementos verticalmente */
+    gap: 70px; /* Espacio entre elementos */ 
+}
+
+.navbar img {
+    width: auto; /* Ancho de la imagen */
+    height: 300px; /* Altura de la imagen */
+    display: block; /* Para que la imagen se comporte como un bloque */
+    object-fit: cover; /* Para que las imagenes no se distorsionen */
+}
+
+
