@@ -1,0 +1,60 @@
+body {
+	font-family: "Elms Sans", sans-serif;
+	background-color: #d8d8d8;
+}
+
+header {
+	background-color: rgb(65, 65, 65);
+	color: whitesmoke;
+	text-align: center;
+}
+
+nav ul{
+	display: flex;
+	justify-content: center;
+	gap: 50px;
+	list-style: none;
+}
+
+section {
+	display: flex;
+	gap: 50px;
+	margin: 30px;
+}
+
+main {
+	width: 80%;
+}
+
+aside {
+	width: 20%;
+	background-color: white;
+	padding: 10px;
+	border-radius: 10px;
+}
+
+article {
+	background-color: white;
+	margin-bottom: 50px;
+	padding: 20px;
+	border-radius: 10px;
+}
+
+article a {
+	background-color: #d8d8d8;
+	color: rgb(255, 0, 0);
+	padding: 2px;
+	text-decoration: none;
+	border: 1px solid black;
+	border-radius: 2px;
+	margin: 5px;
+}
+
+footer {
+	background-color: gray;
+	margin: 30px;
+	border-radius: 10px;
+	text-align: center;
+	padding: 7px;
+}
+

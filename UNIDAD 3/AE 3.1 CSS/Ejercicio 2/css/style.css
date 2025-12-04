@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(199, 199, 199);
+}
+
+li {
+    background-color: white;
+    margin: 10px;
+    margin-right: 70%;
+    padding: 12px;
+    border-radius: 3px;
+    transition: 0.3s ease;
+    font-weight: bold;
+}
+
+li:hover {
+    background-color: red;
+    color: white;
+    transform: translateX(10px);
+}

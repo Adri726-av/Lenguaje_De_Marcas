@@ -1,0 +1,29 @@
+h1{
+	text-align: center;
+}
+
+img, iframe{
+	display: block;
+	margin: auto;
+}
+header{
+	background-image: url(../images/almaceniza.jpg);
+	background-repeat: no-repeat;
+	background-position: center;
+	
+}
+body {
+	background-color: #1c1c1c;
+}
+
+p, li, label {
+	color: #e0e0e0;
+}
+
+a {
+	color: #c0392b;
+}
+
+h1, h2, h3 {
+	color: #d4af37;
+}
