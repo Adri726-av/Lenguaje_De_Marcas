@@ -94,9 +94,8 @@ article.Introduccion p {
 
 main {
     display: flex;
-
 }
-/* Le he preguntado a chatgpt que color podría quedar bien en mi página, y me ha gustado */
+/* Le he preguntado a chatgpt que color podría quedar bien en mi página mandandole una captura, y me ha gustado */
 aside {
     display: flex;
     flex-direction: column;
@@ -122,11 +121,18 @@ aside h3 {
     margin-right: auto;
 }
 
-aside img {
+aside a img {
+    display: flex;
     width: 80%;
+    margin: auto;
     border-radius: 15px;
     border: 1px solid #000000;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+    transition: 0.3s ease;
+}
+
+aside img:hover {
+    transform: scale(1.06);
 }
 
 section {

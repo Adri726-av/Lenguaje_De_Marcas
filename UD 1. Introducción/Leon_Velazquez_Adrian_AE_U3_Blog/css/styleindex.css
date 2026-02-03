@@ -38,10 +38,11 @@ ul.enlaces {
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	gap: 20px;
+	gap: 40px;
 	list-style: none;
 	padding: 30px;
 }
+  
 
 ul.enlaces li a {
 	color: #d4af37;
@@ -75,5 +76,73 @@ a {
 
 h1 {
 	color: #d4af37;
+}
+
+/* Formulario */
+
+.formulario {
+	width: 90%;
+    margin: auto;
+	margin-top: 50px;
+    padding: 50px;
+	padding-top: 0px;
+    background-color: #1a1a1a;
+    border: 1px solid #3a3a3a;
+    box-shadow: 0 0 40px rgba(0,0,0,0.9);
+    border-radius: 10px;
+}
+
+.formulario h2 {
+	text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #f4d03f;
+}
+
+input.text, input.email, input.password, select, input.radio {
+  background-color: #333;
+  color: #d1d1d1;
+  padding: 10px;
+  border: 2px solid #444;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+input.radio {
+  width: auto;
+  margin-right: 8px;
+}
+
+select {
+  padding: 10px;
+  border-radius: 5px;
+}
+
+input.radio:checked {
+  background-color: #f4d03f;
+}
+
+button.submit {
+  background-color: #f4d03f;
+  color: #1f1f1f;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #f39c12;
 }
 

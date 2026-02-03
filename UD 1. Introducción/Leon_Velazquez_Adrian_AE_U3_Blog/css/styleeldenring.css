@@ -86,6 +86,59 @@ article.flex img {
     border-radius: 15px;
 }
 
-article.Introduccion {
-    margin-top: 50px;
+
+
+/* Aside */
+
+main {
+    display: flex;
 }
+
+section {
+    width: 80%;
+    margin-top: 50px;
+    margin-right: 50px;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    justify-content: baseline;
+    align-items: center;
+    width: 20%;
+    margin: 50px;
+    margin-right: 10px;
+    padding-bottom: 50px;
+    background-color: #1a1a1a;
+    border: 1px solid #3a3a3a;
+    box-shadow: 0 0 40px rgba(0,0,0,0.9);
+    border-radius: 10px;
+    height: fit-content;
+}
+
+aside a img {
+    display: flex;
+    margin: auto;
+    width: 80%;
+    border: 1px solid #3a3a3a;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.9);
+    transition: 0.3s ease;
+}
+
+aside img:hover {
+    transform: scale(1.06);
+}
+
+aside h2 {
+    margin-top: 30px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+aside h3 {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+

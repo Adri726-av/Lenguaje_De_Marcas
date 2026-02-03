@@ -44,9 +44,55 @@
     <img src=images/sagasouls.webp>
    </article>
   </main>
-  <aside>
-  </aside>
   <footer>
+    <section class="formulario">
+        <h2>Enlazate a la llama</h2>
+        <form>
+            <label for="nombreElegido">Nombre del Elegido</label>
+            <input type="text" id="nombreElegido" name="nombre" class="text">
+        </form>
+        <form>
+            <label for="claseInicial">Clase inicial</label>
+            <select name="clase" id="claseInicial" class="clase">
+                <option value="guerrero">Guerrero</option>
+                <option value="caballero">Caballero</option>
+                <option value="vagabundo">Vagabundo</option>
+                <option value="ladron">Ladrón</option>
+                <option value="bandido">Bandido</option>
+                <option value="cazador">Cazador</option>
+                <option value="hechicero">Hechicero</option>
+                <option value="piromantico">Piromántico</option>
+                <option value="clerigo">Clérigo</option>
+                <option value="marginado">Marginado</option>
+            </select>
+        </form>
+        <form>
+            <label for="correoUsuario">Correo</label>
+            <input type="email" id="correoUsuario" name="correo" class="email">
+        </form>
+        <form>
+            <label for="contraseña">Contraseña</label>
+            <input type="password" id="contraseña" name="password" class="password">
+        </form>
+        <form>
+            <p>Elige tu juramento:</p>
+            <label>
+            <input type="radio" name="juramento" value="solarios" class="radio">
+            Guerreros de la Luz del Sol 
+            </label>
+            <label>
+            <input type="radio" name="juramento" value="lunaoscura" class="radio">
+            Espadas de la Luna Oscura 
+            </label>
+            <label>
+            <input type="radio" name="juramento" value="cazadores" class="radio">
+            Cazadores de Dragones 
+            </label>
+        </form>
+        <form>
+            <button type="submit" class="submit">Jurar lealtad</button>
+        </form>
+    </section>
    <p>Adrian Leon Velazquez</p>
   </footer>
  </body>
