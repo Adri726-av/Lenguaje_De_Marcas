@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+    <main>
+        <form id="formulario">
+        <h2>Enlazate a la llama</h2>
+            <label for="nombreElegido">Nombre del Elegido</label>
+            <input type="text" id="nombreElegido" name="nombre" class="text">
+            <label for="claseInicial">Clase inicial</label>
+            <select name="clase" id="claseInicial" class="clase">
+                <option value="guerrero">Guerrero</option>
+                <option value="caballero">Caballero</option>
+                <option value="vagabundo">Vagabundo</option>
+                <option value="ladron">Ladrón</option>
+                <option value="bandido">Bandido</option>
+                <option value="cazador">Cazador</option>
+                <option value="hechicero">Hechicero</option>
+                <option value="piromantico">Piromántico</option>
+                <option value="clerigo">Clérigo</option>
+                <option value="marginado">Marginado</option>
+            </select>
+            <label for="correoUsuario">Correo</label>
+            <input type="email" id="correoUsuario" name="correo" class="email">
+            <label for="contraseña">Contraseña</label>
+            <input type="password" id="contraseña" name="password" class="password">
+            <label for="contraseña2">Contraseña (debe coincidir)</label>
+            <input type="password" id="contraseña2" name="password2" class="password">
+            <p>Elige tu juramento:</p>
+            <label>
+            <input type="radio" name="juramento" value="solarios" class="radio">
+            Guerreros de la Luz del Sol 
+            </label>
+            <label>
+            <input type="radio" name="juramento" value="lunaoscura" class="radio">
+            Espadas de la Luna Oscura 
+            </label>
+            <label>
+            <input type="radio" name="juramento" value="cazadores" class="radio">
+            Cazadores de Dragones 
+            </label>
+            <button type="submit" class="submit">Jurar lealtad</button>
+        </form>
+        <p>Adrian Leon Velazquez</p>
+        <script src="js/myscript.js"></script>
+    </main>
+</body>
+</html>

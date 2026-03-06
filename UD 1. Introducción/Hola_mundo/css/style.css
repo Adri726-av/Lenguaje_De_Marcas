@@ -1,0 +1,16 @@
+/*
+*Este es el CSS del index.html
+*/
+
+h1, h2, h3, h4, h5, h6{
+	color:white;
+	background-color:blue;
+}
+
+p a{
+	color:red;
+}
+
+p a  b{
+	color:green;
+}
